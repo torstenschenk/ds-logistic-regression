@@ -1,1 +1,23 @@
-# ds-logistic-regression
+# Logistic Regression
+
+In this repository, you will learn about logistic regression.
+
+## The way to success:
+
+Please work together as **Pair-Programmers** through all the notebooks
+in this particular order:
+
+1. [Logistic Regression](1_Logistic_Regression.ipynb)
+2. [Logistic Regression sklearn](2_Logistic_Regression_sklearn.ipynb)
+3. [Multiclass Classification](3_Multiclass_Classification.ipynb)
+4. [Logistic Regression Exercise](4_Logistic_Regression_Exercise.ipynb)
+5. [SOLUTION for Exercise](5_SOLUTION_Logistic_Regression_Exercise.ipynb)
+
+The first two notebooks will show you how logistic regression works graphically
+and with scikit-learn.
+In the third notebook, you will find an example of a multiclass classification using one of the most popular data science data sets.
+In the fourth notebook, it's your time to implement logistic regression on a new data set. The fifth notebook contains one possible solution to the logistic regression exercise.
+
+## Environment
+
+Use the requirements file in this repo to create a new environment for this task. 
