@@ -20,3 +20,13 @@ In the fourth notebook, it's your time to implement logistic regression on a new
 ## Environment
 
 Use the requirements file in this repo to create a new environment for this task. 
+
+```Bash
+pyenv local 3.9.4
+python -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+*Note: If there are errors during environment setup, try removing the versions from the failing packages in the requirements file.*
