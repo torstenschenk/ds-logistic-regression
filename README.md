@@ -17,16 +17,51 @@ and with scikit-learn.
 In the third notebook, you will find an example of a multiclass classification using one of the most popular data science data sets.
 In the fourth notebook, it's your time to implement logistic regression on a new data set. If you get stuck you can have a look at the solution notebook in the solution branch. 
 
-## Environment
+## Set up your Environment
 
-Use the requirements file in this repo to create a new environment for this task. 
+Please make sure you have forked the repo and set up a new virtual environment. For this purpose you can use the following commands:
+
+The added [requirements file](requirements.txt) contains all libraries and dependencies we need to execute the Logistic Regression notebooks.
+
+*Note: If there are errors during environment setup, try removing the versions from the failing packages in the requirements file. M1 shizzle.*
+
+### **`macOS`** type the following commands : 
+
+
+- Install the virtual environment and the required packages by following commands:
+
+    ```BASH
+    pyenv local 3.11.3
+    python -m venv .venv
+    source .venv/bin/activate
+    pip install --upgrade pip
+    pip install -r requirements.txt
+    ```
+### **`WindowsOS`** type the following commands :
+
+- Install the virtual environment and the required packages by following commands.
+
+   For `PowerShell` CLI :
+
+    ```PowerShell
+    python -m venv .venv
+    .venv\Scripts\Activate.ps1
+    pip install --upgrade pip
+    pip install -r requirements.txt
+    ```
+
+    For `Git-Bash` CLI :
+    ```
+    python -m venv .venv
+    source .venv/Scripts/activate
+    pip install --upgrade pip
+    pip install -r requirements.txt
+    ```
+
+The data used in this notebook is saved in a `.zip` file. To unzip it, copy the block below into your terminal:
 
 ```Bash
-pyenv local 3.11.3
-python -m venv .venv
-source .venv/bin/activate
-pip install --upgrade pip
-pip install -r requirements.txt
+unzip data.zip
 ```
 
 *Note: If there are errors during environment setup, try removing the versions from the failing packages in the requirements file.*
