@@ -1,4 +1,4 @@
-[![Shipping files](https://github.com/neuefische/ds-logistic-regression/actions/workflows/shipping.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-logistic-regression/actions/workflows/shipping.yml)
+[![Shipping files](https://github.com/neuefische/ds-logistic-regression/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-logistic-regression/actions/workflows/workflow-02.yml)
 
 # Logistic Regression
 
