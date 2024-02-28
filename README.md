@@ -1,3 +1,5 @@
+[![Shipping files](https://github.com/neuefische/ds-logistic-regression/actions/workflows/shipping.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-logistic-regression/actions/workflows/shipping.yml)
+
 # Logistic Regression
 
 In this repository, you will learn about logistic regression.
